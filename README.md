@@ -6,6 +6,12 @@ The final output is **`output/GWT-Verified.jsonl`**, accompanied by snapshot dir
 
 This README explains the required inputs, setup, and six construction stages. Project containerization and the preparation of execution evidence include manual work, identified below.
 
+<p align="center">
+  <img width="100%" alt="GWT-Verified dataset construction and validation pipeline" src="https://github.com/user-attachments/assets/56854dfc-9999-4e36-8688-5c8052b9b163" />
+</p>
+
+*Figure 1. The six-stage pipeline used to construct and validate GWT-Verified.*
+
 ## 1. Set up the environment
 
 Requirements:

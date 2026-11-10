@@ -1,4 +1,4 @@
-.PHONY: analysis_metrics generate_reports projects_filter template tests dataset dataset_verified validation
+.PHONY: analysis_metrics generate_reports projects_filter template run_projects_tests dataset validation
 
 # 1) analysis of metrics
 analysis_metrics:
@@ -22,9 +22,6 @@ run_projects_tests:
 
 # 5) Scenario Extraction & Create Snapshots
 dataset:
-	python3 -B scripts/generate_dataset_verified.py --reports output/reports.json --commands output/commands.json --filter passed --exclude-file reports/config/excluded_snapshot_cases.json --snapshot-report-mode prefer --repos-cache-dir /home/luciano/Documentos/Github/gwt-llms-research/repositories --output output/GivenWhenThenVerified.jsonl
-
-dataset_verified:
 	python3 -B scripts/generate_dataset_verified.py --reports output/reports.json --commands output/commands.json --filter passed --exclude-file reports/config/excluded_snapshot_cases.json --snapshot-report-mode require --repos-cache-dir /home/luciano/Documentos/Github/gwt-llms-research/repositories --output output/GivenWhenThenVerified.jsonl
 
 # 6) Snapshots Validation
